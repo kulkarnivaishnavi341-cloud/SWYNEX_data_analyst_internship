@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,483 accepted records,483 accepted records,PASS,t1-1.PNG t1-2.PNG t1-3.PNG
+T02,Missing or empty input,Clear error,Input file not found,PASS,t1-4.PNG
+T03,Constraint violation,1 record quarantined,1 record quarantined,PASS,t1-6.PNG t1-5.PNG t1-7.PNG

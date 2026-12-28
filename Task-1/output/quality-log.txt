@@ -1,1 +1,39 @@
 
+SWYNEX TECHNOLOGIES
+DATA ANALYST INTERNSHIP
+TASK 01: CLEAN TRANSACTION RECORDS
+
+DATA CLEANING REPORT
+----------------------------
+
+Original Records: 525
+Duplicate Records Removed: 25
+Records After Deduplication: 500
+
+Invalid Dates: 10
+Missing Unit Prices: 8
+
+Accepted Records: 483
+Quarantined Records: 17
+
+DATA CLEANING ACTIVITIES
+----------------------------
+1. Inspected original dataset.
+2. Removed exact duplicate records.
+3. Identified invalid dates.
+4. Identified missing unit prices.
+5. Standardized category names.
+6. Separated invalid records.
+7. Calculated sales amount for valid,
+   non-returned transactions.
+
+VALIDATION
+----------------------------
+Accepted + Quarantined = Total
+
+483 + 17
+= 500
+
+Original dataset preserved.
+
+END OF REPORT
